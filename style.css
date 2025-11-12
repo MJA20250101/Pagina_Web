@@ -1,0 +1,76 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+}
+
+/* === LEYENDA === */
+.info.legend {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 45px 70px; /* más grande */
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 18px;
+  color: #222;
+  width: 280px;
+}
+
+.info.legend h4 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #2E7D32;
+  font-weight: 700;
+}
+
+.info.legend div {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.info.legend div span {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.info.legend div img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* === POPUPS DEL MAPA === */
+.leaflet-popup-content-wrapper {
+  font-size: 18px; /* agranda el texto */
+  padding: 20px; /* más espacio interno */
+  border-radius: 12px; /* bordes redondeados */
+}
+
+.leaflet-popup-content {
+  line-height: 1.6;
+  color: #222;
+}
+
+.leaflet-popup-tip {
+  width: 16px;
+  height: 16px;
+}
+
+.leaflet-popup-close-button {
+  font-size: 20px; /* botón de cierre más grande */
+  top: 10px;
+  right: 10px;
+}
